@@ -1,0 +1,466 @@
+{
+  "general": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440000",
+      "question": "What is the capital of France?",
+      "options": [
+        "London",
+        "Berlin",
+        "Paris",
+        "Madrid"
+      ],
+      "correct": 3,
+      "category": "general"
+    },
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440001",
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Jupiter",
+        "Saturn"
+      ],
+      "correct": 2,
+      "category": "general"
+    },
+    {
+      "id": "c101852d-3616-4aff-9cd0-f4cf3225bec3",
+      "question": "What is the Capital of Nepal?",
+      "options": [
+        "New Delhi",
+        "London",
+        "Kathmandu",
+        "Paris"
+      ],
+      "correct": 3,
+      "category": "general"
+    },
+    {
+      "id": "d201852d-3616-4aff-9cd0-f4cf3225bec4",
+      "question": "Which is the largest ocean on Earth?",
+      "options": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "correct": 4,
+      "category": "general"
+    },
+    {
+      "id": "e301852d-3616-4aff-9cd0-f4cf3225bec5",
+      "question": "Who painted the Mona Lisa?",
+      "options": [
+        "Vincent van Gogh",
+        "Leonardo da Vinci",
+        "Pablo Picasso",
+        "Michelangelo"
+      ],
+      "correct": 2,
+      "category": "general"
+    },
+    {
+      "id": "f401852d-3616-4aff-9cd0-f4cf3225bec6",
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "options": [
+        "China",
+        "South Korea",
+        "Japan",
+        "Thailand"
+      ],
+      "correct": 3,
+      "category": "general"
+    },
+    {
+      "id": "g501852d-3616-4aff-9cd0-f4cf3225bec7",
+      "question": "What is the currency of the United Kingdom?",
+      "options": [
+        "Euro",
+        "Dollar",
+        "Pound Sterling",
+        "Yen"
+      ],
+      "correct": 3,
+      "category": "general"
+    },
+    {
+      "id": "h601852d-3616-4aff-9cd0-f4cf3225bec8",
+      "question": "Which is the longest river in the world?",
+      "options": [
+        "Amazon River",
+        "Nile River",
+        "Yangtze River",
+        "Mississippi River"
+      ],
+      "correct": 2,
+      "category": "general"
+    },
+    {
+      "id": "i701852d-3616-4aff-9cd0-f4cf3225bec9",
+      "question": "Who wrote 'Romeo and Juliet'?",
+      "options": [
+        "Charles Dickens",
+        "William Shakespeare",
+        "Jane Austen",
+        "Mark Twain"
+      ],
+      "correct": 2,
+      "category": "general"
+    },
+    {
+      "id": "j801852d-3616-4aff-9cd0-f4cf3225beca",
+      "question": "What is the largest desert in the world?",
+      "options": [
+        "Sahara Desert",
+        "Arabian Desert",
+        "Gobi Desert",
+        "Antarctic Desert"
+      ],
+      "correct": 1,
+      "category": "general"
+    }
+  ],
+  "science": [
+    {
+      "id": "550e8400-e29b-41d4-a716-446655440002",
+      "question": "What is the chemical symbol for water?",
+      "options": [
+        "H2O",
+        "CO2",
+        "O2",
+        "NaCl"
+      ],
+      "correct": 1,
+      "category": "science"
+    },
+    {
+      "id": "k901852d-3616-4aff-9cd0-f4cf3225becb",
+      "question": "What is the hardest natural substance on Earth?",
+      "options": [
+        "Gold",
+        "Iron",
+        "Diamond",
+        "Platinum"
+      ],
+      "correct": 3,
+      "category": "science"
+    },
+    {
+      "id": "l002852d-3616-4aff-9cd0-f4cf3225becc",
+      "question": "Which gas do plants absorb from the atmosphere?",
+      "options": [
+        "Oxygen",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correct": 2,
+      "category": "science"
+    },
+    {
+      "id": "m103852d-3616-4aff-9cd0-f4cf3225becd",
+      "question": "What is the speed of light in vacuum?",
+      "options": [
+        "300,000 km/s",
+        "150,000 km/s",
+        "500,000 km/s",
+        "1,000,000 km/s"
+      ],
+      "correct": 1,
+      "category": "science"
+    },
+    {
+      "id": "n204852d-3616-4aff-9cd0-f4cf3225bece",
+      "question": "Which planet has the most moons?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Mars",
+        "Uranus"
+      ],
+      "correct": 2,
+      "category": "science"
+    },
+    {
+      "id": "o305852d-3616-4aff-9cd0-f4cf3225becf",
+      "question": "What is the main gas found in the air we breathe?",
+      "options": [
+        "Oxygen",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Helium"
+      ],
+      "correct": 3,
+      "category": "science"
+    },
+    {
+      "id": "p406852d-3616-4aff-9cd0-f4cf3225bed0",
+      "question": "Which blood type is known as the universal donor?",
+      "options": [
+        "A+",
+        "B+",
+        "AB+",
+        "O-"
+      ],
+      "correct": 4,
+      "category": "science"
+    },
+    {
+      "id": "q507852d-3616-4aff-9cd0-f4cf3225bed1",
+      "question": "What is the process by which plants make their own food?",
+      "options": [
+        "Respiration",
+        "Photosynthesis",
+        "Digestion",
+        "Fermentation"
+      ],
+      "correct": 2,
+      "category": "science"
+    },
+    {
+      "id": "r608852d-3616-4aff-9cd0-f4cf3225bed2",
+      "question": "Which element has the atomic number 1?",
+      "options": [
+        "Helium",
+        "Oxygen",
+        "Hydrogen",
+        "Carbon"
+      ],
+      "correct": 3,
+      "category": "science"
+    }
+  ],
+  "math": [
+    {
+      "id": "t810852d-3616-4aff-9cd0-f4cf3225bed4",
+      "question": "What is the value of \u00cf\u20ac (pi) rounded to two decimal places?",
+      "options": [
+        "3.14",
+        "3.41",
+        "3.16",
+        "3.12"
+      ],
+      "correct": 1,
+      "category": "math"
+    },
+    {
+      "id": "u911852d-3616-4aff-9cd0-f4cf3225bed5",
+      "question": "What is 15 \u00c3\u2014 6?",
+      "options": [
+        "80",
+        "90",
+        "100",
+        "110"
+      ],
+      "correct": 2,
+      "category": "math"
+    },
+    {
+      "id": "v012852d-3616-4aff-9cd0-f4cf3225bed6",
+      "question": "What is the square root of 144?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correct": 3,
+      "category": "math"
+    },
+    {
+      "id": "w113852d-3616-4aff-9cd0-f4cf3225bed7",
+      "question": "If x + 5 = 12, what is the value of x?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": 3,
+      "category": "math"
+    },
+    {
+      "id": "x214852d-3616-4aff-9cd0-f4cf3225bed8",
+      "question": "What is 3/4 as a percentage?",
+      "options": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ],
+      "correct": 3,
+      "category": "math"
+    },
+    {
+      "id": "y315852d-3616-4aff-9cd0-f4cf3225bed9",
+      "question": "What is the area of a rectangle with length 8cm and width 5cm?",
+      "options": [
+        "13 cm\u00c2\u00b2",
+        "40 cm\u00c2\u00b2",
+        "26 cm\u00c2\u00b2",
+        "35 cm\u00c2\u00b2"
+      ],
+      "correct": 2,
+      "category": "math"
+    },
+    {
+      "id": "z416852d-3616-4aff-9cd0-f4cf3225beda",
+      "question": "What is 2\u00c2\u00b3 (2 cubed)?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10"
+      ],
+      "correct": 3,
+      "category": "math"
+    },
+    {
+      "id": "a517852d-3616-4aff-9cd0-f4cf3225bedb",
+      "question": "What is the next number in the sequence: 2, 4, 8, 16, ___?",
+      "options": [
+        "24",
+        "28",
+        "32",
+        "36"
+      ],
+      "correct": 3,
+      "category": "math"
+    },
+    {
+      "id": "b618852d-3616-4aff-9cd0-f4cf3225bedc",
+      "question": "What is 45 \u00c3\u00b7 9?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "correct": 2,
+      "category": "math"
+    },
+    {
+      "id": "c719852d-3616-4aff-9cd0-f4cf3225bedd",
+      "question": "What is the average of 10, 20, 30, 40, and 50?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "correct": 2,
+      "category": "math"
+    }
+  ],
+  "programming": [
+    {
+      "id": "d820852d-3616-4aff-9cd0-f4cf3225bede",
+      "question": "Which language is known as the language of the web?",
+      "options": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "C++"
+      ],
+      "correct": 3,
+      "category": "programming"
+    },
+    {
+      "id": "e921852d-3616-4aff-9cd0-f4cf3225bedf",
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Tech Modern Language",
+        "Hyper Transfer Markup Language",
+        "Home Tool Markup Language"
+      ],
+      "correct": 1,
+      "category": "programming"
+    },
+    {
+      "id": "f032852d-3616-4aff-9cd0-f4cf3225bee0",
+      "question": "Which symbol is used for single-line comments in Python?",
+      "options": [
+        "//",
+        "#",
+        "/*",
+        "--"
+      ],
+      "correct": 2,
+      "category": "programming"
+    },
+    {
+      "id": "g143852d-3616-4aff-9cd0-f4cf3225bee1",
+      "question": "What does CSS stand for?",
+      "options": [
+        "Computer Style Sheets",
+        "Creative Style System",
+        "Cascading Style Sheets",
+        "Colorful Style Sheets"
+      ],
+      "correct": 3,
+      "category": "programming"
+    },
+    {
+      "id": "h254852d-3616-4aff-9cd0-f4cf3225bee2",
+      "question": "Which data structure uses LIFO (Last In First Out) principle?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Array",
+        "Linked List"
+      ],
+      "correct": 2,
+      "category": "programming"
+    },
+    {
+      "id": "i365852d-3616-4aff-9cd0-f4cf3225bee3",
+      "question": "What is the correct file extension for Python files?",
+      "options": [
+        ".pt",
+        ".py",
+        ".python",
+        ".pyt"
+      ],
+      "correct": 2,
+      "category": "programming"
+    },
+    {
+      "id": "j476852d-3616-4aff-9cd0-f4cf3225bee4",
+      "question": "Which loop is guaranteed to execute at least once?",
+      "options": [
+        "for loop",
+        "while loop",
+        "do-while loop",
+        "if-else loop"
+      ],
+      "correct": 3,
+      "category": "programming"
+    },
+    {
+      "id": "k587852d-3616-4aff-9cd0-f4cf3225bee5",
+      "question": "What does SQL stand for?",
+      "options": [
+        "Structured Query Language",
+        "Standard Query Language",
+        "Simple Question Language",
+        "System Query Language"
+      ],
+      "correct": 1,
+      "category": "programming"
+    },
+    {
+      "id": "l698852d-3616-4aff-9cd0-f4cf3225bee6",
+      "question": "Which company developed the Java programming language?",
+      "options": [
+        "Microsoft",
+        "Apple",
+        "Sun Microsystems",
+        "IBM"
+      ],
+      "correct": 3,
+      "category": "programming"
+    }
+  ]
+}

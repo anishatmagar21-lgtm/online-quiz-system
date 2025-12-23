@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- User Information Form -->
+        <div id="user-info" class="card">
+            <h1>Welcome to Online Quiz System</h1>
+            <form id="userForm">
+                <div class="form-group">
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email ID:</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="category">Quiz Category:</label>
+                    <select id="category" required>
+                        <option value="">Select Category</option>
+                        <option value="general">General Knowledge</option>
+                        <option value="science">Science</option>
+                        <option value="math">Mathematics</option>
+                        <option value="programming">Programming</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="btn">Start Quiz</button>
+            </form>
+        </div>
+
+        <!-- Quiz Interface (Hidden initially) -->
+        <div id="quiz-container" class="card" style="display: none;">
+            <div class="quiz-header">
+                <h2 id="quiz-title">Quiz</h2>
+                <div class="timer">
+                    Time Left: <span id="timer">10:00</span>
+                </div>
+            </div>
+            
+            <div id="question-container">
+                <!-- Questions will be loaded here -->
+            </div>
+            
+            <div class="quiz-navigation">
+                <button id="prev-btn" class="btn btn-secondary">Previous</button>
+                <span id="question-counter">Question 1 of 10</span>
+                <button id="next-btn" class="btn">Next</button>
+                <button id="submit-btn" class="btn btn-submit" style="display: none;">Submit Quiz</button>
+            </div>
+        </div>
+
+        <!-- Results (Hidden initially) -->
+        <div id="result-container" class="card" style="display: none;">
+            <h2>Quiz Completed!</h2>
+            <div id="result-details">
+                <!-- Results will be displayed here -->
+            </div>
+        </div>
+
+        <!-- Admin Access Button -->
+        <div class="admin-access">
+            <button id="admin-btn" class="btn btn-admin">Admin Access</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
